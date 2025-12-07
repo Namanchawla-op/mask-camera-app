@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mask Camera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="container">
+    <video id="camera" autoplay playsinline></video>
+
+    <!-- Mask Overlay -->
+    <img id="mask" src="mask.png">
+
+    <button id="capture">📸 Capture</button>
+
+    <canvas id="canvas"></canvas>
+
+    <a id="downloadLink" download="masked-photo.png">Download Photo</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
